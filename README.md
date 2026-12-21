@@ -14,8 +14,8 @@ that's why independent verification is central to how i build. [hekswerk-assured
 
 i work mostly in Python and TypeScript these days. i build Model Context Protocol (MCP) clients and servers, write agent hooks, and use GitHub Actions for CI/CD. other regular tools include Cloudflare Workers, SQLite, and D1.
 
-- [agent-cockpit](https://github.com/libardo667/agent-cockpit) puts a coding agent's commands, output, and conversation in order alongside the git workspace, so i can see what changed as it happens.
-- [review-scheduler](https://github.com/libardo667/review-scheduler) gives a fresh reviewer the raw evidence in a separate clone. i want to know whether they can reach the same conclusion without hearing the author's story first.
+- [agent-cockpit](https://github.com/libardo667/agent-cockpit) lets me run Codex and Claude Code side by side in one terminal. when two sessions both ask for approval, my answer goes only to the request i focused.
+- [review-scheduler](https://github.com/libardo667/review-scheduler) gives Claude Code a read-only snapshot of a published revision. Bubblewrap keeps my working files out of the reviewer’s filesystem. i want to know what a fresh reviewer can work out from the evidence without hearing my story first.
 - [kenshi-agent-env](https://github.com/libardo667/kenshi-agent-env) checks an agent's chosen action against fresh game state before it can act. a lot can change between seeing the world and trying to do something in it.
 
 ## the rest of the workshop
