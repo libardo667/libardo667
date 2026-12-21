@@ -12,7 +12,11 @@ that's why independent verification is central to how i build. [hekswerk-assured
 
 ## tools i build for working with agents
 
-i work mostly in Python and TypeScript these days. i build Model Context Protocol (MCP) clients and servers, write agent hooks, and use GitHub Actions for CI/CD. other regular tools include Cloudflare Workers, SQLite, and D1.
+i work mostly in Python and TypeScript these days. i built a Model Context Protocol (MCP) server for Game Shelf and an MCP tool gateway for Grimoire. the gateway exposed only explicitly allowlisted tools to agents. both projects live in private repositories. happy to walk through either one.
+
+[this runnable extraction from Grimoire](https://github.com/libardo667/grimoire-mcp-policy) shows what happens when an agent loses access between discovering a tool and using it.
+
+i use independent review with Codex, Antigravity and Claude Code. the part i’d bring to a team’s CI pipeline is the independent check of what changed. my pinned repositories run automated tests in GitHub Actions on pull requests.
 
 - [agent-cockpit](https://github.com/libardo667/agent-cockpit) lets me run Codex and Claude Code side by side in one terminal. when two sessions both ask for approval, my answer goes only to the request i focused.
 - [review-scheduler](https://github.com/libardo667/review-scheduler) gives Claude Code a read-only snapshot of a published revision. Bubblewrap keeps my working files out of the reviewer’s filesystem. i want to know what a fresh reviewer can work out from the evidence without hearing my story first.
@@ -28,4 +32,4 @@ lately, that has meant building long-running ai agents inside simulated worlds, 
 
 when i'm not building, i'm probably crocheting or knitting something structurally unreasonable, learning dutch, or thinking about stigmergy, polycentric systems, and the social lives of artificial minds.
 
-based in the hague, netherlands. 🏳️‍🌈🏳️‍⚧️
+[LinkedIn](https://www.linkedin.com/in/levi-banks/) · based in the hague, netherlands. 🏳️‍🌈🏳️‍⚧️
