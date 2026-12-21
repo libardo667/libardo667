@@ -2,15 +2,25 @@
 
 i'm a renaissance enby (they/them) who builds strange, ambitious systems with ai.
 
-i do most of my software engineering in conversation with coding agents. i set the direction, shape the architecture, and decide what would count as evidence that the thing works. i also build tools to make the agents challenge their own work.
+i do most of my software engineering in conversation with coding agents. i set the direction, shape the architecture, and decide what would count as evidence that the thing works.
 
 one question i keep coming back to is *what could this system get wrong while appearing to work perfectly?*
 
 in one of my experiments, the tests passed and a second agent signed off. the software reported two successful deliveries. the function that actually sends things ran zero times.
 
-that's why independent review and verification are central to how i build. with [hekswerk-assured](https://github.com/libardo667/hekswerk-assured), i'm building that practice into codex and antigravity. i want a fresh reviewer to work from the original request, find a case where the tests might lie to us, and predict what we should see. then i ask the implementing agent to measure what actually happened, fix what it can reproduce, and check again. i [test the review process itself](https://github.com/libardo667/hekswerk-assured/tree/main/showcase), too, including the times it misses something.
+that's why independent verification is central to how i build. [hekswerk-assured](https://github.com/libardo667/hekswerk-assured) brings that practice into Codex and Antigravity. a fresh reviewer predicts where the tests might mislead us. i ask the implementing agent to measure what actually happened, fix what it can reproduce, and check again. i also [publish the cases the reviewers missed](https://github.com/libardo667/hekswerk-assured/blob/main/showcase/trials/verification.md).
 
-i run [hekswerk.com](https://hekswerk.com), the umbrella for my independent technical practice and experiments. i don't have a primary stack. i just work. i follow the problem and use whatever the work asks for, from reverse engineering and simulation to interfaces, data, writing, and language models.
+## tools i build for working with agents
+
+i work mostly in Python and TypeScript these days. i build Model Context Protocol (MCP) clients and servers, write agent hooks, and use GitHub Actions for CI/CD. other regular tools include Cloudflare Workers, SQLite, and D1.
+
+- [agent-cockpit](https://github.com/libardo667/agent-cockpit) puts a coding agent's commands, output, and conversation in order alongside the git workspace, so i can see what changed as it happens.
+- [review-scheduler](https://github.com/libardo667/review-scheduler) gives a fresh reviewer the raw evidence in a separate clone. i want to know whether they can reach the same conclusion without hearing the author's story first.
+- [kenshi-agent-env](https://github.com/libardo667/kenshi-agent-env) checks an agent's chosen action against fresh game state before it can act. a lot can change between seeing the world and trying to do something in it.
+
+## the rest of the workshop
+
+i run [hekswerk.com](https://hekswerk.com), the umbrella for my independent technical practice and experiments.
 
 my projects tend to circle the same questions from different directions. how does intelligence act inside complex worlds? how do identity and continuity survive changing bodies and contexts? how can systems reveal their real affordances instead of being approximated from the outside? how can technology support memory, coordination, creativity, and collective sensemaking without flattening the people inside it?
 
